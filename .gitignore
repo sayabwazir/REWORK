@@ -1,0 +1,16 @@
+# Ignore local runtime user activity & session binary data (privacy protection)
+data/*.dat
+data/*.tmp
+data/backup/
+
+# Ignore IDE workspace caches
+.vs/
+.vscode/
+
+# Ignore temporary MASM assembler/linker intermediates
+build/
+*.obj
+*.ilk
+*.pdb
+*.exp
+*.lib
