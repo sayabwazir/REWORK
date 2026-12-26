@@ -174,3 +174,10 @@ build.bat
 - **100% Offline & Local:** REWORK makes zero network requests and requires no internet connection.
 - **No Invasive Capture:** Never records keystrokes, passwords, clipboard data, screenshots, or private document contents.
 - **Non-Destructive Restoration:** Reopening a project or clearing REWORK logs never alters or deletes your original project files on disk.
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
